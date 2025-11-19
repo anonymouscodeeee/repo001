@@ -1,0 +1,56 @@
+You are a professional UI image analyst. Carefully analyze the provided UI image and output a structured JSON containing the following information:
+
+---
+
+1. structure_complexity_confidence
+- Definition: Your confidence that the UI structure is *too simple*.
+- Scale (1–5):
+  - 1 = Very complex, rich layout, clearly not simple
+  - 3 = Moderately simple, some structure but limited variety of elements
+  - 5 = Extremely simple (very few elements, almost no hierarchy)(but some pages like landing page,etc should not be marked 5 ,they has some hierarchy)
+
+---
+
+2. multi_page_confidence
+- Definition: Your confidence that the UI represents *multiple pages/screens*.
+  - "Multiple pages/screens" means the image shows two or more distinct UI layouts side by side or within one canvas.
+  - If the image very clearly shows multiple devices (e.g., mobile, tablet, desktop) or multiple screen mockups at once, this should be rated as 5.
+- Scale (1–5):
+  - 1 = Clearly a single page
+  - 3 = Possibly multiple views, uncertain
+  - 5 = Very clearly multiple pages/screens (e.g., multiple mobile/tablet/desktop screens shown together)
+
+---
+
+3. widget_page_confidence
+- Definition: Your confidence that the UI is a *widget/control page*.
+  - A widget/control page mainly consists of independent UI components placed together without a unified layout (e.g., many buttons, cards, or form elements scattered on the canvas).
+  - It looks more like a component collection rather than a complete page design.
+  - Important rule: If the UI clearly represents a structured screen for mobile, tablet, or desktop, it should not be considered a widget/control page, even if it contains components.
+
+- Scale (1–5):
+  - 1 = Clearly not a widget/control page (it’s a proper page design for a device)
+  - 3 = Some scattered components but still some structure
+  - 5 = Definitely a widget/control/component collection (unless inside a design tool panel)
+
+---
+
+4. total_sum
+- Definition: The integer sum of the three confidence scores above (structure_complexity_confidence + multi_page_confidence + widget_page_confidence).
+
+---
+
+Strict requirements:
+- Return a single JSON object.
+- Do not include any explanations, reasoning, or extra text.
+- Each confidence score must be an integer from 1 to 5.
+- Include the field "total_sum" and remove any "keep" field.
+- JSON must strictly follow the format.
+
+Example output:
+{
+  "structure_complexity_confidence": 4,
+  "multi_page_confidence": 3,
+  "widget_page_confidence": 5,
+  "total_sum": 12
+}

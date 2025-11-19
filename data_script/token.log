@@ -1,0 +1,14 @@
+                                folder  total_tokens  text_tokens  other_tokens
+0     jAdKXNhWlHSTXX7aJ86ZVC_301_13790        117292          442        116850
+1      ws8tpKY1tozI7jjv47ZTtm_158_1197         33808           93         33715
+2       q37V1eCkFnDfiDGegAywJa_233_432         69794          154         69640
+3        2mQw2Nh3ZXHErZKvtkSAp9_0_4859         28253           49         28204
+4      koiR7wO2Ft9kox1weGAEV4_114_5140         21679           85         21594
+..                                 ...           ...          ...           ...
+208     JsKeCYlefsGSbHD1ASpm3q_40_1116        215816          663        215153
+209      oCzyl3fupOMdVs28CBgi7C_4_7438         47738          192         47546
+210      PD6aCKAyPDq5MJGZ9QrCXv_57_737         19296          109         19187
+211      1CG6BgWKzIqfraKBPADveQ_15_783         43156           51         43105
+212  KFnWa8cJ2RRiLliwvJuGVB_1403_21613         71032           83         70949
+
+[213 rows x 4 columns]

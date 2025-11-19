@@ -1,0 +1,31 @@
+{
+    "total_initial_pages": 44988,
+    "filtering_stages": [
+        {
+            "stage_name": "JSON Logic Filter",
+            "pages_in": 44988,
+            "pages_removed": 13023,
+            "removal_percentage": 28.95,
+            "pages_out": 31965
+        },
+        {
+            "stage_name": "Intra-Filekey ClipSim Filter",
+            "pages_in": 31965,
+            "pages_removed": 5654,
+            "removal_percentage": 17.69,
+            "pages_out": 26311
+        },
+        {
+            "stage_name": "Inter-Filekey ClipSim Filter",
+            "pages_in": 26311,
+            "pages_removed": 14994,
+            "removal_percentage": 56.99,
+            "pages_out": 12054
+        }
+    ],
+    "final_summary": {
+        "total_pages_retained": 12054,
+        "overall_retention_percentage": 26.79,
+        "total_pages_removed": 32934
+    },
+}
